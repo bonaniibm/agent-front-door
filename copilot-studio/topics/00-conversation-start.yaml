@@ -1,0 +1,59 @@
+# AFD - Conversation Start (replaces the system Conversation Start topic)
+# Classifies the caller once, before anything else: human, verified AI agent, guest agent, or suspect.
+# Global.afd_DeclaredAgent and Global.afd_Mandate come from the chat's customContext (Dynamics 365 context
+# variables of the same name); they are blank for an ordinary human chat.
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnConversationStart
+  id: main
+  actions:
+    - kind: HttpRequestAction
+      id: afdClassify
+      method: Post
+      url: __AFD_URL__/api/classify
+      headers:
+        x-functions-key: __AFD_KEY__
+
+      body:
+        kind: JsonRequestContent
+        content: |-
+          ={
+              conversationId: System.Conversation.Id,
+              declaredAgent: Global.afd_DeclaredAgent,
+              mandate: Global.afd_Mandate,
+              utterance: ""
+          }
+
+      errorHandling:
+        kind: ContinueOnErrorBehavior
+        statusCode: Topic.StatusCode
+        errorResponseBody: Topic.ErrorBody
+
+      response: Topic.Classified
+      responseSchema:
+        kind: Record
+        properties:
+          callerClass: String
+          reasonsText: String
+          summary: String
+          greeting: String
+          scopesText: String
+
+    - kind: SetVariable
+      id: afdSetClass
+      variable: Global.afd_CallerClass
+      value: =Coalesce(Topic.Classified.callerClass, "human")
+
+    - kind: SetVariable
+      id: afdSetSummary
+      variable: Global.afd_MandateSummary
+      value: =Coalesce(Topic.Classified.summary, "Front Door unavailable: caller not classified.")
+
+    - kind: SetVariable
+      id: afdSetGreeting
+      variable: Topic.Greeting
+      value: =Coalesce(Topic.Classified.greeting, "Hi! I can check an order, start a return, or answer questions about our policies. How can I help?")
+
+    - kind: SendActivity
+      id: afdGreet
+      activity: "{Topic.Greeting}"

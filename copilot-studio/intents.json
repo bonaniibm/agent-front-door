@@ -1,0 +1,54 @@
+[
+  {
+    "schema": "AFDOrderStatus",
+    "name": "Order status",
+    "intent": "order_status",
+    "triggers": [
+      "Where is my order", "Track my order", "Order status", "When will my parcel arrive", "Has my order shipped",
+      "My package hasn't arrived", "Delivery status", "Check order", "REQUEST=order_status", "ORDER_STATUS"
+    ]
+  },
+  {
+    "schema": "AFDStartReturn",
+    "name": "Start a return",
+    "intent": "start_return",
+    "triggers": [
+      "I want to return my order", "Start a return", "Return an item", "Send it back", "I need a return label",
+      "How do I return this", "REQUEST=start_return", "START_RETURN"
+    ]
+  },
+  {
+    "schema": "AFDRefund",
+    "name": "Refund",
+    "intent": "refund",
+    "triggers": [
+      "I want a refund", "Refund my order", "Can I get my money back", "Partial refund", "Refund for a damaged item",
+      "Request a refund", "REQUEST=refund", "REFUND"
+    ]
+  },
+  {
+    "schema": "AFDChangeAddress",
+    "name": "Change delivery address",
+    "intent": "change_address",
+    "triggers": [
+      "Change my delivery address", "Update the shipping address", "Deliver to a different address", "Wrong address on my order",
+      "New address for my order", "REQUEST=change_address", "CHANGE_ADDRESS"
+    ]
+  },
+  {
+    "schema": "AFDLoyalty",
+    "name": "Redeem loyalty points",
+    "intent": "loyalty_redeem",
+    "triggers": [
+      "Redeem my loyalty points", "Use my reward points", "Redeem gift card", "Transfer my points", "REQUEST=loyalty_redeem"
+    ]
+  },
+  {
+    "schema": "AFDStoreInfo",
+    "name": "Store hours and policies",
+    "intent": "policy_info",
+    "triggers": [
+      "Store hours", "When are you open", "What is your return policy", "Opening times", "Refund policy", "REQUEST=policy_info"
+    ]
+  }
+]

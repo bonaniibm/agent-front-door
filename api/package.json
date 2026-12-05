@@ -1,0 +1,25 @@
+{
+  "name": "agent-front-door-api",
+  "version": "0.1.0",
+  "description": "Front Door API: classifies callers, verifies delegation mandates and applies per-intent risk policy for a Dynamics 365 Contact Center + Copilot Studio agent.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/functions/*.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "start": "func start",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.7.0",
+    "jose": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -12,3 +12,4 @@ evidence/**/video/
 *.webm
 *.mp4
 docs/media/frames/
+api/.package/

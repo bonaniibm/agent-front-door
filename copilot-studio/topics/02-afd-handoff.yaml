@@ -1,0 +1,36 @@
+# AFD - Hand off (called by AFD - Act and Escalate)
+# Transfers to Dynamics 365 Contact Center. Global.afd_CallerClass travels as a context variable, and the
+# workstream's route-to-queue rules send the conversation to: Human customers, Agent-originated, or Fraud review.
+# Global.afd_MandateSummary is the plain-text line the representative sees (who is calling, for whom, with what rights).
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: SetVariable
+      id: afdDefaultReason
+      variable: Global.afd_EscalationReason
+      value: =Coalesce(Global.afd_EscalationReason, "customer_request")
+
+    # Don't forward the raw mandate (a bearer token) to the representative's side; the summary says what it allows.
+    # These two assignments also declare the variables' type: Copilot Studio infers a global's type from
+    # an assignment, and a global that is only ever read is "not recognized".
+    - kind: SetVariable
+      id: afdDropMandate
+      variable: Global.afd_Mandate
+      value: =""
+
+    - kind: SetVariable
+      id: afdDropDeclared
+      variable: Global.afd_DeclaredAgent
+      value: =""
+
+    - kind: TransferConversationV2
+      id: afdTransfer
+      transferType:
+        kind: TransferToAgent
+        messageToAgent: "{Global.afd_MandateSummary} Reason: {Global.afd_EscalationReason}."
+
+inputType: {}
+outputType: {}

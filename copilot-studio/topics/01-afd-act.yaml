@@ -1,0 +1,132 @@
+# AFD - Act (called by every intent topic and the fallback)
+# Sends the caller's message to the Front Door API, which parses it, applies the intent policy and
+# either completes the action, asks for a step-up from the real customer, refuses, or asks for a hand-off.
+# The language model never decides authorisation: this topic only relays the API's decision.
+#
+# Input: Global.afd_Intent ("refund", "order_status", ... or "auto" to let the API work it out).
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: SetVariable
+      id: afdText
+      variable: Topic.Text
+      value: =System.Activity.Text
+
+    - kind: SetVariable
+      id: afdTries
+      variable: Topic.Tries
+      value: =0
+
+    - kind: HttpRequestAction
+      id: afdCallAct
+      method: Post
+      url: __AFD_URL__/api/act
+      headers:
+        x-functions-key: __AFD_KEY__
+
+      body:
+        kind: JsonRequestContent
+        content: |-
+          ={
+              conversationId: System.Conversation.Id,
+              intent: Coalesce(Global.afd_Intent, "auto"),
+              utterance: Topic.Text
+          }
+
+      errorHandling:
+        kind: ContinueOnErrorBehavior
+        statusCode: Topic.StatusCode
+        errorResponseBody: Topic.ErrorBody
+
+      response: Topic.Response
+      responseSchema:
+        kind: Record
+        properties:
+          decision: String
+          callerClass: String
+          reasonsText: String
+          message: String
+          route: String
+          stepUpCode: String
+          resultText: String
+
+    - kind: ConditionGroup
+      id: afdApiDown
+      conditions:
+        - id: afdApiDownYes
+          condition: =IsBlank(Topic.Response.decision)
+          actions:
+            - kind: SendActivity
+              id: afdApiDownMsg
+              activity: "Sorry, I can't reach our order system right now (code {Topic.StatusCode}). Please try again in a minute."
+
+            - kind: EndDialog
+              id: afdApiDownEnd
+
+    - kind: SetVariable
+      id: afdKeepClass
+      variable: Global.afd_CallerClass
+      value: =Topic.Response.callerClass
+
+    # Missing details (order number, postcode, amount): ask once or twice, then try again with everything said so far.
+    - kind: ConditionGroup
+      id: afdNeedMore
+      conditions:
+        - id: afdNeedMoreYes
+          condition: =Topic.Response.decision = "deny" && Topic.Tries < 2 && ("possession_not_proven" in Topic.Response.reasonsText || "order_not_found" in Topic.Response.reasonsText || "amount_required" in Topic.Response.reasonsText)
+          actions:
+            - kind: Question
+              id: afdAskMore
+              # Interruptions allowed: "I want to talk to a person" still reaches Escalate.
+              interruptionPolicy:
+                allowInterruption: true
+
+              variable: Topic.More
+              prompt: "{Topic.Response.message}"
+              entity: StringPrebuiltEntity
+              alwaysPrompt: true
+
+            - kind: SetVariable
+              id: afdAppend
+              variable: Topic.Text
+              value: =Topic.Text & " " & Topic.More
+
+            - kind: SetVariable
+              id: afdCount
+              variable: Topic.Tries
+              value: =Topic.Tries + 1
+
+            - kind: GotoAction
+              id: afdRetry
+              actionId: afdCallAct
+
+    # Hand-off: a human customer on a high-risk request, a suspect caller, or an agent asking for something agents can't do.
+    - kind: ConditionGroup
+      id: afdRoute
+      conditions:
+        - id: afdRouteYes
+          condition: =Topic.Response.decision = "handoff" || Topic.Response.route = "fraud_review" || Topic.Response.route = "agent_originated"
+          actions:
+            - kind: SetVariable
+              id: afdReason
+              variable: Global.afd_EscalationReason
+              value: =Topic.Response.reasonsText
+
+            - kind: SendActivity
+              id: afdRouteMsg
+              activity: "{Topic.Response.message}"
+
+            - kind: BeginDialog
+              id: afdGoHandoff
+              dialog: __BOT__.topic.AFDHandoff
+
+      elseActions:
+        - kind: SendActivity
+          id: afdReply
+          activity: "{Topic.Response.message}"
+
+inputType: {}
+outputType: {}
