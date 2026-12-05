@@ -133,6 +133,10 @@ through the Omnichannel chat SDK, with a "customer's phone" for approvals and a 
 - **A nuisance poller** asks "where is it now?" again and again: throttled after five.
 - **A replayed mandate** is caught on the token id: *agent_suspect*.
 
+**[IMAGE: docs/media/stepup.png — Pip asks for a 150 refund; its mandate allows 100, so Maya approves on her phone first]**
+
+**[IMAGE: docs/media/fraud-review.png — An undeclared bot goes straight for a refund and an address change, and is routed to Fraud review]**
+
 I ran all seven callers five times through the real chat channel: 35 conversations, no errors, and the same outcome every round.
 
 | Caller | Caller class | Ended in | Agent replies per run |

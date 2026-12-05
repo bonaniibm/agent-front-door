@@ -13,3 +13,4 @@ evidence/**/video/
 *.mp4
 docs/media/frames/
 api/.package/
+evidence/demo/frames/

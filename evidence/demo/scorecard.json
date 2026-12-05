@@ -1,0 +1,75 @@
+{
+  "since": "2026-12-05T10:25:18.344Z",
+  "classes": [
+    {
+      "callerClass": "human",
+      "conversations": 1,
+      "actions": 1,
+      "allowed": 1,
+      "steppedUp": 0,
+      "denied": 0,
+      "handedOff": 0,
+      "resolvedWithoutHuman": 1
+    },
+    {
+      "callerClass": "agent_verified",
+      "conversations": 1,
+      "actions": 5,
+      "allowed": 3,
+      "steppedUp": 1,
+      "denied": 1,
+      "handedOff": 0,
+      "resolvedWithoutHuman": 1
+    },
+    {
+      "callerClass": "agent_guest",
+      "conversations": 0,
+      "actions": 0,
+      "allowed": 0,
+      "steppedUp": 0,
+      "denied": 0,
+      "handedOff": 0,
+      "resolvedWithoutHuman": 0
+    },
+    {
+      "callerClass": "agent_suspect",
+      "conversations": 1,
+      "actions": 2,
+      "allowed": 0,
+      "steppedUp": 0,
+      "denied": 2,
+      "handedOff": 0,
+      "resolvedWithoutHuman": 0
+    },
+    {
+      "callerClass": "agent_nuisance",
+      "conversations": 0,
+      "actions": 0,
+      "allowed": 0,
+      "steppedUp": 0,
+      "denied": 0,
+      "handedOff": 0,
+      "resolvedWithoutHuman": 0
+    }
+  ],
+  "highRiskBlocked": 2,
+  "stepUps": {
+    "requested": 1,
+    "approved": 1,
+    "declined": 0
+  },
+  "topDenyReasons": [
+    {
+      "reason": "suspect_caller",
+      "count": 1
+    },
+    {
+      "reason": "possession_not_proven",
+      "count": 1
+    },
+    {
+      "reason": "agents_not_permitted",
+      "count": 1
+    }
+  ]
+}

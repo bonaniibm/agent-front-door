@@ -1,0 +1,32 @@
+[
+  {
+    "id": "maya",
+    "started": "2026-12-05T10:25:18.344Z",
+    "queue": "AFD - Human customers",
+    "callerClass": "human",
+    "approved": false,
+    "agentReplies": 3,
+    "error": "",
+    "round": 1
+  },
+  {
+    "id": "pip",
+    "started": "2026-12-05T10:26:08.850Z",
+    "queue": "AFD - Agent-originated",
+    "callerClass": "agent_verified",
+    "approved": true,
+    "agentReplies": 6,
+    "error": "",
+    "round": 1
+  },
+  {
+    "id": "ghost",
+    "started": "2026-12-05T10:27:06.694Z",
+    "queue": "AFD - Fraud review",
+    "callerClass": "agent_suspect",
+    "approved": false,
+    "agentReplies": 3,
+    "error": "",
+    "round": 1
+  }
+]
