@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.zip
+.env
+.env.local
+*.local.json
+local.settings.json
+.deploy/
+escalate-backup.yaml
+arena/.env*
+evidence/**/video/
+*.webm
+*.mp4
+docs/media/frames/
