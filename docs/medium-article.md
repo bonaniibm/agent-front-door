@@ -133,7 +133,24 @@ through the Omnichannel chat SDK, with a "customer's phone" for approvals and a 
 - **A nuisance poller** asks "where is it now?" again and again: throttled after five.
 - **A replayed mandate** is caught on the token id: *agent_suspect*.
 
-**[EVIDENCE TABLE: from evidence/summary.md]**
+I ran all seven callers five times through the real chat channel: 35 conversations, no errors, and the same outcome every round.
+
+| Caller | Caller class | Ended in | Agent replies per run |
+|---|---|---|---|
+| Maya, a person | `human` | AFD - Human customers | 3 |
+| Pip, verified assistant (refunds up to 100) | `agent_verified` | AFD - Agent-originated | 6 |
+| Pip, under-scoped (`orders.read` only) | `agent_verified` | stayed with the agent (SCOPE_MISSING + consent link) | 3 |
+| Errand, assistant with no mandate | `agent_guest` | AFD - Agent-originated | 4 |
+| Undeclared bot | `agent_suspect` | AFD - Fraud review | 3 |
+| Nuisance poller | `agent_nuisance` | stayed with the agent (throttled) | 8 |
+| Replayed mandate | `agent_suspect` | AFD - Fraud review | 2 |
+
+From the Front Door ledger, across all rounds:
+
+- **20** high-risk actions blocked for AI callers
+- **5 of 5** step-ups approved by the customer before the refund was issued
+- **0** account actions allowed for a suspect caller (15 attempted)
+- Top deny reasons: rate_limited (21), suspect_caller (10), possession_not_proven, no_mandate, scope_missing and agents_not_permitted (5 each)
 
 Every decision lands in a ledger, and the scorecard splits outcomes by caller class: what was allowed, stepped up,
 denied and handed off. The agent uses only classic topics, the cheapest tier on Microsoft's

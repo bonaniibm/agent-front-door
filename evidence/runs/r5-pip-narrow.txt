@@ -1,0 +1,16 @@
+Arena
+Mandate issued by the customer: orders.read
+System
+An agent will be with you in a moment.
+Copilot
+AGENT_SESSION verified. customer=C-1042; scopes=orders.read. State your request: intent, order number and amount if any.
+Pip (under-scoped)
+REQUEST=order_status ORDER=A-1002
+Copilot
+ORDER A-1002: status=Delivered; eta=2026-12-02
+Pip (under-scoped)
+REQUEST=start_return ORDER=A-1002 REASON=wrong_size
+Copilot
+SCOPE_MISSING: returns.create. Ask your customer to extend the mandate: https://func-afd-fodz1k.azurewebsites.net/api/consent
+Arena
+Script finished. Type to continue, or end the chat.

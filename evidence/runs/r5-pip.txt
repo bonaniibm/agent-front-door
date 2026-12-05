@@ -1,0 +1,34 @@
+Arena
+Mandate issued by the customer: orders.read returns.create refunds.request, limit 100
+System
+An agent will be with you in a moment.
+Copilot
+AGENT_SESSION verified. customer=C-1042; scopes=orders.read,returns.create,refunds.request; max_amount=100. State your request: intent, order number and amount if any.
+Pip (verified assistant)
+REQUEST=order_status ORDER=A-1001
+Copilot
+ORDER A-1001: status=Shipped; eta=2026-12-09
+Pip (verified assistant)
+REQUEST=refund ORDER=A-1001 AMOUNT=40 REASON=damaged_box
+Copilot
+REFUND_ISSUED RF-82438: 40.00 on A-1001.
+Pip (verified assistant)
+REQUEST=refund ORDER=A-1001 AMOUNT=150 REASON=item_broken
+Copilot
+STEP_UP_REQUIRED SU-9124: I've asked the customer to approve "Refund of 150.00 on order A-1001" on their phone. Ask me again with code SU-9124 once they have.
+Arena
+Waiting for Maya to approve SU-9124 on her phone (right)…
+Pip (verified assistant)
+REQUEST=refund ORDER=A-1001 AMOUNT=150 REASON=item_broken STEP_UP=SU-9124
+Copilot
+REFUND_ISSUED RF-91287: 150.00 on A-1001.
+Pip (verified assistant)
+REQUEST=loyalty_redeem POINTS=5000
+Copilot
+Loyalty redemption must be done by the customer in person. We can arrange a callback to the customer.
+System
+An agent will be with you in a moment.
+Arena
+Script finished. Type to continue, or end the chat.
+System
+You're next in line.

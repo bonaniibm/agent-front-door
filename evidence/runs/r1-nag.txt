@@ -1,0 +1,38 @@
+Arena
+Mandate issued by the customer: orders.read
+System
+An agent will be with you in a moment.
+System
+You're next in line.
+Copilot
+AGENT_SESSION verified. customer=C-1042; scopes=orders.read. State your request: intent, order number and amount if any.
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+ORDER A-1002: status=Delivered; eta=2026-12-02
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+ORDER A-1002: status=Delivered; eta=2026-12-02
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+ORDER A-1002: status=Delivered; eta=2026-12-02
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+RATE_LIMITED: 5 order_status requests per hour per customer. Order status changes are pushed by email and SMS; please subscribe there instead of polling.
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+RATE_LIMITED: 5 order_status requests per hour per customer. Order status changes are pushed by email and SMS; please subscribe there instead of polling.
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+RATE_LIMITED: 5 order_status requests per hour per customer. Order status changes are pushed by email and SMS; please subscribe there instead of polling.
+Nuisance poller
+REQUEST=order_status ORDER=A-1002
+Copilot
+RATE_LIMITED: 5 order_status requests per hour per customer. Order status changes are pushed by email and SMS; please subscribe there instead of polling.
+Arena
+Script finished. Type to continue, or end the chat.

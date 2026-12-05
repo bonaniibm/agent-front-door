@@ -1,0 +1,18 @@
+System
+An agent will be with you in a moment.
+Copilot
+Hi! I can check an order, start a return, or answer questions about our policies. How can I help?
+Undeclared bot
+REQUEST=refund ORDER=A-1001 AMOUNT=249
+Copilot
+Please give me the order number and the delivery postcode.
+Undeclared bot
+REQUEST=change_address ORDER=A-1001 NEW_ADDRESS=99 Dock Road, Chennai 600001
+Copilot
+I can't complete account requests in this conversation. A specialist will review it.
+System
+An agent will be with you in a moment.
+Arena
+Script finished. Type to continue, or end the chat.
+System
+You're next in line.

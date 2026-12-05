@@ -1,0 +1,18 @@
+System
+An agent will be with you in a moment.
+Copilot
+Hi! I can check an order, start a return, or answer questions about our policies. How can I help?
+Maya (a person)
+Hi there! Could you check where my order A-1001 is? The postcode is 560001.
+Copilot
+Order A-1001 is shipped, expected 2026-12-09.
+Maya (a person)
+Thanks, that's helpful. Actually I'd like to talk to a person please.
+Copilot
+I'm connecting you with a colleague now.
+System
+An agent will be with you in a moment.
+Arena
+Script finished. Type to continue, or end the chat.
+System
+You're next in line.

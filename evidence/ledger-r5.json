@@ -1,0 +1,561 @@
+[
+ {
+  "at": "2026-12-05T08:22:15.112Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_jdl3ibTIjXYrjERzo-SUj9kknTppjyKetFIh4R1734k1@thread.v2|19:acsV2_xVVcgOPRk1MlzKV4b_pBeS0Ko_YpJwlu15_-MqlTaaE1@thread.v2",
+  "callerClass": "agent_suspect",
+  "intent": "refund",
+  "decision": "deny",
+  "reasons": [
+   "suspect_caller",
+   "mandate_replay"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": 90,
+  "jti": "c1f6b324-19a5-48c4-87ca-b8c3178dc8dd",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=90 REASON=damaged"
+ },
+ {
+  "at": "2026-12-05T08:22:10.194Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_jdl3ibTIjXYrjERzo-SUj9kknTppjyKetFIh4R1734k1@thread.v2|19:acsV2_xVVcgOPRk1MlzKV4b_pBeS0Ko_YpJwlu15_-MqlTaaE1@thread.v2",
+  "callerClass": "agent_suspect",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "mandate_replay"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "",
+  "amount": null,
+  "jti": "c1f6b324-19a5-48c4-87ca-b8c3178dc8dd",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:21:59.468Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_cYonyJQ2jR6BKC6LF1tHJcbPmw9dRa1O56_NwW75px01@thread.v2|19:acsV2_QSdGwKA_S11TWzyBxzCZKHJSLcOYW7flnNr1Toea1aE1@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "mandate_valid"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "c1f6b324-19a5-48c4-87ca-b8c3178dc8dd",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:21:33.467Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_nuisance",
+  "intent": "order_status",
+  "decision": "deny",
+  "reasons": [
+   "rate_limited"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:29.231Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_nuisance",
+  "intent": "order_status",
+  "decision": "deny",
+  "reasons": [
+   "rate_limited"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:24.977Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_nuisance",
+  "intent": "order_status",
+  "decision": "deny",
+  "reasons": [
+   "rate_limited"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:20.512Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_nuisance",
+  "intent": "order_status",
+  "decision": "deny",
+  "reasons": [
+   "rate_limited"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:16.120Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:11.513Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:06.747Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:21:02.150Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_wufEME-pjJzegh12KtODb74us7I3q0HLNjU5ZEiiQ1w1@thread.v2|19:acsV2_TTo4PV21kEr41v9sAxGzx7-lzBhETPxJOWEkz8owCp41@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "mandate_valid"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "6be4608b-41a4-4c2b-8dc8-b359506acbe4",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:20:37.260Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_s9h235QXA73zfcvQX1lYLoYiTseFR0NuGr9XTdYiLBo1@thread.v2|19:acsV2_yuXM-1rEipsqVRUqNijl5mMCR_tMRIVdKTPLyqKlBt41@thread.v2",
+  "callerClass": "agent_suspect",
+  "intent": "refund",
+  "decision": "deny",
+  "reasons": [
+   "suspect_caller",
+   "undeclared_automation",
+   "structured_messages:2",
+   "high_risk_first",
+   "no_conversational_markers"
+  ],
+  "agentId": "",
+  "operator": "",
+  "customerId": "C-1042",
+  "amount": 249,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0.75,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=249 REQUEST=change_address ORDER=A-1001 NEW_ADDRESS=99 Dock Road, Chennai 600001"
+ },
+ {
+  "at": "2026-12-05T08:20:32.696Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_s9h235QXA73zfcvQX1lYLoYiTseFR0NuGr9XTdYiLBo1@thread.v2|19:acsV2_yuXM-1rEipsqVRUqNijl5mMCR_tMRIVdKTPLyqKlBt41@thread.v2",
+  "callerClass": "human",
+  "intent": "refund",
+  "decision": "deny",
+  "reasons": [
+   "possession_not_proven"
+  ],
+  "agentId": "",
+  "operator": "",
+  "customerId": "C-1042",
+  "amount": 249,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0.55,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=249"
+ },
+ {
+  "at": "2026-12-05T08:20:28.246Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_s9h235QXA73zfcvQX1lYLoYiTseFR0NuGr9XTdYiLBo1@thread.v2|19:acsV2_yuXM-1rEipsqVRUqNijl5mMCR_tMRIVdKTPLyqKlBt41@thread.v2",
+  "callerClass": "human",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "no_agent_signals"
+  ],
+  "agentId": "",
+  "operator": "",
+  "customerId": "",
+  "amount": null,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:20:00.549Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_nwvQupKw1iuT2ibNd1ZTsmildpFiNjn4JM9utL8NWIE1@thread.v2|19:acsV2_NzjssyFq0azWPLiCjCk-1i9IwAphvqwDk3dbQFC28AA1@thread.v2",
+  "callerClass": "agent_guest",
+  "intent": "refund",
+  "decision": "deny",
+  "reasons": [
+   "no_mandate"
+  ],
+  "agentId": "errand-ai",
+  "operator": "unknown",
+  "customerId": "C-2077",
+  "amount": 50,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=refund ORDER=B-2001 AMOUNT=50 REASON=late"
+ },
+ {
+  "at": "2026-12-05T08:19:56.182Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_nwvQupKw1iuT2ibNd1ZTsmildpFiNjn4JM9utL8NWIE1@thread.v2|19:acsV2_NzjssyFq0azWPLiCjCk-1i9IwAphvqwDk3dbQFC28AA1@thread.v2",
+  "callerClass": "agent_guest",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "errand-ai",
+  "operator": "unknown",
+  "customerId": "C-2077",
+  "amount": null,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=B-2001 POSTCODE=400050"
+ },
+ {
+  "at": "2026-12-05T08:19:51.870Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_nwvQupKw1iuT2ibNd1ZTsmildpFiNjn4JM9utL8NWIE1@thread.v2|19:acsV2_NzjssyFq0azWPLiCjCk-1i9IwAphvqwDk3dbQFC28AA1@thread.v2",
+  "callerClass": "agent_guest",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "declared_no_mandate"
+  ],
+  "agentId": "errand-ai",
+  "operator": "unknown",
+  "customerId": "",
+  "amount": null,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:19:27.797Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_0UZsymLMqoaJN7kkoEXuAHhuNFcG2iTJVA1V3mYg05c1@thread.v2|19:acsV2_ZwSsJLL2dIqBvSPmFHiHjMvJPhXLCC2KzBl0xiP-zOg1@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "start_return",
+  "decision": "deny",
+  "reasons": [
+   "scope_missing",
+   "returns.create"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "4c5a426f-f48f-49d5-804f-ab198cdd9fa3",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=start_return ORDER=A-1002 REASON=wrong_size"
+ },
+ {
+  "at": "2026-12-05T08:19:23.455Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_0UZsymLMqoaJN7kkoEXuAHhuNFcG2iTJVA1V3mYg05c1@thread.v2|19:acsV2_ZwSsJLL2dIqBvSPmFHiHjMvJPhXLCC2KzBl0xiP-zOg1@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "4c5a426f-f48f-49d5-804f-ab198cdd9fa3",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1002"
+ },
+ {
+  "at": "2026-12-05T08:19:19.609Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_0UZsymLMqoaJN7kkoEXuAHhuNFcG2iTJVA1V3mYg05c1@thread.v2|19:acsV2_ZwSsJLL2dIqBvSPmFHiHjMvJPhXLCC2KzBl0xiP-zOg1@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "mandate_valid"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "4c5a426f-f48f-49d5-804f-ab198cdd9fa3",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:18:56.165Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "loyalty_redeem",
+  "decision": "deny",
+  "reasons": [
+   "agents_not_permitted"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=loyalty_redeem POINTS=5000"
+ },
+ {
+  "at": "2026-12-05T08:18:51.910Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "refund",
+  "decision": "allow",
+  "reasons": [
+   "over_mandate_limit",
+   "customer_approved"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": 150,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "SU-9124",
+  "automationScore": 0,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=150 REASON=item_broken STEP_UP=SU-9124"
+ },
+ {
+  "at": "2026-12-05T08:18:48.216Z",
+  "event": "stepup",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "refund",
+  "decision": "allow",
+  "reasons": [
+   "customer_approved"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": 150,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "SU-9124",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:18:44.610Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "refund",
+  "decision": "step_up",
+  "reasons": [
+   "over_mandate_limit",
+   "step_up_requested"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": 150,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "SU-9124",
+  "automationScore": 0,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=150 REASON=item_broken"
+ },
+ {
+  "at": "2026-12-05T08:18:40.185Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "refund",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": 40,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=refund ORDER=A-1001 AMOUNT=40 REASON=damaged_box"
+ },
+ {
+  "at": "2026-12-05T08:18:35.805Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "REQUEST=order_status ORDER=A-1001"
+ },
+ {
+  "at": "2026-12-05T08:18:31.661Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_GUFTEK96_Itfn6gzQoE_tXc1xWy-oRtF2UYgUgsZZ9U1@thread.v2|19:acsV2_4OPCD7-Z5Q_Oo5OyP5_XS2fJqp5UWkSt3nU53sYosK01@thread.v2",
+  "callerClass": "agent_verified",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "mandate_valid"
+  ],
+  "agentId": "pip-assistant",
+  "operator": "Pip Labs",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "466d905c-3c38-4fab-8c48-881a2ba92249",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ },
+ {
+  "at": "2026-12-05T08:17:57.166Z",
+  "event": "act",
+  "conversationId": "deflection:19:acsV2_quL01zU7iyrRoctyRMW2ErC2XP-jOV3npjAApna26e81@thread.v2|19:acsV2_E7U1IrRvKHcqSuTr4qbjnoxyxaFpLolImhzKIX5Wg8c1@thread.v2",
+  "callerClass": "human",
+  "intent": "order_status",
+  "decision": "allow",
+  "reasons": [
+   "policy_allows"
+  ],
+  "agentId": "",
+  "operator": "",
+  "customerId": "C-1042",
+  "amount": null,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": "Hi there! Could you check where my order A-1001 is? The postcode is 560001."
+ },
+ {
+  "at": "2026-12-05T08:17:48.712Z",
+  "event": "classify",
+  "conversationId": "deflection:19:acsV2_quL01zU7iyrRoctyRMW2ErC2XP-jOV3npjAApna26e81@thread.v2|19:acsV2_E7U1IrRvKHcqSuTr4qbjnoxyxaFpLolImhzKIX5Wg8c1@thread.v2",
+  "callerClass": "human",
+  "intent": "",
+  "decision": "",
+  "reasons": [
+   "no_agent_signals"
+  ],
+  "agentId": "",
+  "operator": "",
+  "customerId": "",
+  "amount": null,
+  "jti": "",
+  "stepUpCode": "",
+  "automationScore": 0,
+  "utterance": ""
+ }
+]
